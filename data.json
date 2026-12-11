@@ -1,21 +1,21 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-10T20:04:14.653146+00:00",
+  "timestamp": "2026-12-11T10:32:36.105135+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-11T08:00:00+00:00",
-    "seconds_remaining": 42945,
-    "formatted_countdown": "11h 55m 45s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "11 Dec, 01:34 AM IST"
+    "next_slot_iso": "2026-12-11T14:00:00+00:00",
+    "seconds_remaining": 12443,
+    "formatted_countdown": "03h 27m 23s",
+    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
+    "now_ist": "11 Dec, 04:02 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2007,
-    "total_views": 2359090,
-    "total_likes": 20278,
+    "total_views": 2359161,
+    "total_likes": 20274,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
     "system_health": "All Systems Operational (11 Channels Active 1-11)",
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12581.9,
+      "watch_time_hours": 12582.3,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214463
+    "avg_views_per_channel": 214469
   },
   "issues": [],
   "channels": [
@@ -181,37 +181,37 @@
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 41.2
+            "percent": 39.7
           },
           {
             "country": "Uzbekistan",
             "code": "UZ",
             "flag": "🇺🇿",
-            "percent": 16.7
+            "percent": 16.9
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 13.0
+            "percent": 13.5
           },
           {
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 6.8
+            "percent": 6.9
           },
           {
-            "country": "Vietnam",
-            "code": "VN",
-            "flag": "🇻🇳",
-            "percent": 5.7
+            "country": "Myanmar (Burma)",
+            "code": "MM",
+            "flag": "🇲🇲",
+            "percent": 6.0
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 16.6
+            "percent": 17.0
           }
         ],
         "age_distribution": [
@@ -221,11 +221,11 @@
           },
           {
             "range": "18–24 years",
-            "percent": 7.8
+            "percent": 7.7
           },
           {
             "range": "25–34 years",
-            "percent": 31.0
+            "percent": 30.5
           },
           {
             "range": "35–44 years",
@@ -233,20 +233,20 @@
           },
           {
             "range": "45–54 years",
-            "percent": 13.1
+            "percent": 13.2
           },
           {
             "range": "55–64 years",
-            "percent": 12.1
+            "percent": 12.2
           },
           {
             "range": "65+ years",
-            "percent": 13.0
+            "percent": 13.2
           }
         ],
         "gender": {
-          "male": 72.9,
-          "female": 27.1
+          "male": 73.4,
+          "female": 26.6
         },
         "traffic_sources": [
           {
@@ -357,7 +357,7 @@
       "stock_status": "Plentiful (30.0 days)",
       "stock_color": "#10B981",
       "latest_run_status": "success",
-      "latest_run_time": "2026-12-10T10:07:13.385077+00:00",
+      "latest_run_time": "2026-12-11T07:42:54.002104+00:00",
       "latest_uploaded_video": {
         "title": "This spider calculates jumps like a fighter pilot 🤯 #Shorts",
         "youtube_id": "3DnWSoNHNOc",
@@ -1980,32 +1980,32 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636433,
+      "total_views": 1636436,
       "channel_total_videos": 85,
       "avg_views_per_video": 19252,
       "engagement_rate": 0.8,
-      "total_likes": 8877,
+      "total_likes": 8874,
       "analytics": {
-        "watch_time_hours": 8727.6,
+        "watch_time_hours": 8727.7,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 26.2
+            "percent": 25.9
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 21.2
+            "percent": 21.3
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 14.3
+            "percent": 14.4
           },
           {
             "country": "Uzbekistan",
@@ -2017,7 +2017,7 @@
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 9.2
+            "percent": 9.3
           },
           {
             "country": "Other countries",
@@ -2053,7 +2053,7 @@
           },
           {
             "range": "65+ years",
-            "percent": 28.6
+            "percent": 28.7
           }
         ],
         "gender": {
@@ -2209,7 +2209,7 @@
           "uploaded_at": "2026-10-22T00:46:18Z",
           "thumbnail": "https://i.ytimg.com/vi/tyQ4y6uqLHQ/mqdefault.jpg",
           "views": 46659,
-          "likes": 403,
+          "likes": 402,
           "comments": 0,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -2240,8 +2240,8 @@
           "studio_url": "https://studio.youtube.com/video/dbOAeZqeptM/edit",
           "uploaded_at": "2026-10-21T00:42:57Z",
           "thumbnail": "https://i.ytimg.com/vi/dbOAeZqeptM/mqdefault.jpg",
-          "views": 42942,
-          "likes": 137,
+          "views": 42943,
+          "likes": 136,
           "comments": 2,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142873,
+          "views": 142874,
           "likes": 371,
           "comments": 0,
           "is_clean": true,
@@ -3250,8 +3250,8 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563727,
-          "likes": 1992,
+          "views": 563742,
+          "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
           "privacy_status": "public",
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 27958,
+      "total_views": 27967,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-10T10:52:12.497267+00:00",
+      "latest_run_time": "2026-12-11T08:06:23.743505+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -3882,7 +3882,7 @@
           "male": 48.2,
           "female": 51.8
         },
-        "watch_time_hours": 149.1
+        "watch_time_hours": 149.2
       },
       "uploaded_videos": [
         {
@@ -3972,7 +3972,7 @@
           "studio_url": "https://studio.youtube.com/video/vcji4azaE4c/edit",
           "uploaded_at": "2026-11-16T02:25:12.500759+00:00",
           "thumbnail": "https://i.ytimg.com/vi/vcji4azaE4c/mqdefault.jpg",
-          "views": 36,
+          "views": 37,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -4324,7 +4324,7 @@
           "studio_url": "https://studio.youtube.com/video/9gHZdaW9Gqo/edit",
           "uploaded_at": "2026-11-04T02:46:09.259005+00:00",
           "thumbnail": "https://i.ytimg.com/vi/9gHZdaW9Gqo/mqdefault.jpg",
-          "views": 764,
+          "views": 765,
           "likes": 4,
           "comments": 0,
           "is_clean": true,
@@ -4340,7 +4340,7 @@
           "studio_url": "https://studio.youtube.com/video/vPE3GnQxYxY/edit",
           "uploaded_at": "2026-11-03T21:49:46.742506+00:00",
           "thumbnail": "https://i.ytimg.com/vi/vPE3GnQxYxY/mqdefault.jpg",
-          "views": 953,
+          "views": 954,
           "likes": 17,
           "comments": 0,
           "is_clean": true,
@@ -4596,7 +4596,7 @@
           "studio_url": "https://studio.youtube.com/video/Wl-N1fZ-Kjs/edit",
           "uploaded_at": "2026-10-26T21:03:44.967434+00:00",
           "thumbnail": "https://i.ytimg.com/vi/Wl-N1fZ-Kjs/mqdefault.jpg",
-          "views": 40,
+          "views": 53,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286665,
+      "total_views": 286667,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -8061,25 +8061,25 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 33.0
+            "percent": 32.5
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 24.5
+            "percent": 24.7
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 12.4
+            "percent": 12.5
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 10.1
+            "percent": 10.2
           },
           {
             "country": "Uzbekistan",
@@ -8091,7 +8091,7 @@
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 13.6
+            "percent": 13.7
           }
         ],
         "age_distribution": [
@@ -11575,7 +11575,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 604,
-      "total_views": 257054,
+      "total_views": 257107,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -11696,7 +11696,7 @@
           "male": 83.3,
           "female": 16.7
         },
-        "watch_time_hours": 1371.0
+        "watch_time_hours": 1371.2
       },
       "uploaded_videos": [
         {
@@ -11706,7 +11706,7 @@
           "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
           "uploaded_at": "2026-12-03T19:47:53Z",
           "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-          "views": 33348,
+          "views": 33400,
           "likes": 774,
           "comments": 3,
           "is_clean": true,
@@ -11722,7 +11722,7 @@
           "studio_url": "https://studio.youtube.com/video/0fwInwRfcaM/edit",
           "uploaded_at": "2026-12-02T22:09:09Z",
           "thumbnail": "https://i.ytimg.com/vi/0fwInwRfcaM/mqdefault.jpg",
-          "views": 1128,
+          "views": 1130,
           "likes": 31,
           "comments": 0,
           "is_clean": true,
@@ -11770,7 +11770,7 @@
           "studio_url": "https://studio.youtube.com/video/xO4CJ50o2e0/edit",
           "uploaded_at": "2026-12-01T08:37:54Z",
           "thumbnail": "https://i.ytimg.com/vi/xO4CJ50o2e0/mqdefault.jpg",
-          "views": 4956,
+          "views": 4957,
           "likes": 103,
           "comments": 0,
           "is_clean": true,
@@ -11898,7 +11898,7 @@
           "studio_url": "https://studio.youtube.com/video/Ry9cg21oJoQ/edit",
           "uploaded_at": "2026-11-26T09:05:03Z",
           "thumbnail": "https://i.ytimg.com/vi/Ry9cg21oJoQ/mqdefault.jpg",
-          "views": 930,
+          "views": 931,
           "likes": 21,
           "comments": 0,
           "is_clean": true,
@@ -11962,7 +11962,7 @@
           "studio_url": "https://studio.youtube.com/video/cjS6oE7p4tc/edit",
           "uploaded_at": "2026-11-24T10:31:05Z",
           "thumbnail": "https://i.ytimg.com/vi/cjS6oE7p4tc/mqdefault.jpg",
-          "views": 13291,
+          "views": 13292,
           "likes": 256,
           "comments": 3,
           "is_clean": true,
@@ -12042,7 +12042,7 @@
           "studio_url": "https://studio.youtube.com/video/YVeDeIVBpuk/edit",
           "uploaded_at": "2026-11-21T00:05:32Z",
           "thumbnail": "https://i.ytimg.com/vi/YVeDeIVBpuk/mqdefault.jpg",
-          "views": 714,
+          "views": 715,
           "likes": 25,
           "comments": 1,
           "is_clean": true,
@@ -12090,7 +12090,7 @@
           "studio_url": "https://studio.youtube.com/video/Cw0LBTyFKzE/edit",
           "uploaded_at": "2026-11-19T08:09:50Z",
           "thumbnail": "https://i.ytimg.com/vi/Cw0LBTyFKzE/mqdefault.jpg",
-          "views": 470,
+          "views": 472,
           "likes": 16,
           "comments": 1,
           "is_clean": true,
@@ -12170,7 +12170,7 @@
           "studio_url": "https://studio.youtube.com/video/EK348-BpHEQ/edit",
           "uploaded_at": "2026-11-17T01:56:20Z",
           "thumbnail": "https://i.ytimg.com/vi/EK348-BpHEQ/mqdefault.jpg",
-          "views": 528,
+          "views": 529,
           "likes": 18,
           "comments": 0,
           "is_clean": true,
@@ -12250,7 +12250,7 @@
           "studio_url": "https://studio.youtube.com/video/2mhV6i41_Kw/edit",
           "uploaded_at": "2026-11-14T07:06:48Z",
           "thumbnail": "https://i.ytimg.com/vi/2mhV6i41_Kw/mqdefault.jpg",
-          "views": 247,
+          "views": 248,
           "likes": 8,
           "comments": 0,
           "is_clean": true,
@@ -12314,7 +12314,7 @@
           "studio_url": "https://studio.youtube.com/video/hS2HHHFeWEM/edit",
           "uploaded_at": "2026-11-12T00:54:33Z",
           "thumbnail": "https://i.ytimg.com/vi/hS2HHHFeWEM/mqdefault.jpg",
-          "views": 26543,
+          "views": 26546,
           "likes": 663,
           "comments": 1,
           "is_clean": true,
@@ -12442,7 +12442,7 @@
           "studio_url": "https://studio.youtube.com/video/Nugc375oKqE/edit",
           "uploaded_at": "2026-11-07T06:41:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nugc375oKqE/mqdefault.jpg",
-          "views": 2485,
+          "views": 2486,
           "likes": 81,
           "comments": 2,
           "is_clean": true,
@@ -12954,7 +12954,7 @@
           "studio_url": "https://studio.youtube.com/video/x78ZzAeyuh4/edit",
           "uploaded_at": "2026-10-18T20:56:57Z",
           "thumbnail": "https://i.ytimg.com/vi/x78ZzAeyuh4/mqdefault.jpg",
-          "views": 229,
+          "views": 230,
           "likes": 8,
           "comments": 0,
           "is_clean": true,
@@ -13019,7 +13019,7 @@
           "uploaded_at": "2026-10-15T00:59:09Z",
           "thumbnail": "https://i.ytimg.com/vi/xF_eaMIU8f0/mqdefault.jpg",
           "views": 324,
-          "likes": 13,
+          "likes": 12,
           "comments": 0,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -13098,7 +13098,7 @@
           "studio_url": "https://studio.youtube.com/video/IuwRxj1v-G0/edit",
           "uploaded_at": "2026-10-10T17:37:07Z",
           "thumbnail": "https://i.ytimg.com/vi/IuwRxj1v-G0/mqdefault.jpg",
-          "views": 565,
+          "views": 567,
           "likes": 21,
           "comments": 1,
           "is_clean": true,
@@ -13178,7 +13178,7 @@
           "studio_url": "https://studio.youtube.com/video/MQZ8gXWkNis/edit",
           "uploaded_at": "2026-09-28T08:26:01Z",
           "thumbnail": "https://i.ytimg.com/vi/MQZ8gXWkNis/mqdefault.jpg",
-          "views": 63246,
+          "views": 63251,
           "likes": 1386,
           "comments": 2,
           "is_clean": true,
@@ -13257,7 +13257,7 @@
         "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
         "uploaded_at": "2026-12-03T19:47:53Z",
         "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-        "views": 33348,
+        "views": 33400,
         "likes": 774,
         "comments": 3,
         "is_clean": true,
@@ -13266,8 +13266,8 @@
         "channel_name": "Godfather Sins",
         "is_blocked": false
       },
-      "total_likes": 6719,
-      "avg_views_per_video": 2678,
+      "total_likes": 6718,
+      "avg_views_per_video": 2679,
       "stock_status": "Plentiful (28.0 days)",
       "stock_color": "#10B981"
     },
@@ -13508,7 +13508,7 @@
           "studio_url": "https://studio.youtube.com/video/F7xkH8fiw3E/edit",
           "uploaded_at": "2026-11-15T23:13:55Z",
           "thumbnail": "https://i.ytimg.com/vi/F7xkH8fiw3E/mqdefault.jpg",
-          "views": 22,
+          "views": 23,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -14499,7 +14499,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 30,
-      "total_views": 6407,
+      "total_views": 6411,
       "channel_total_videos": 80,
       "uploaded_count": 70,
       "drive_queue_count": 0,
