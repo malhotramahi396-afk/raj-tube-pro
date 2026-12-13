@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-12T19:58:43.928291+00:00",
+  "timestamp": "2026-12-13T08:28:12.994937+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-13T08:00:00+00:00",
-    "seconds_remaining": 43276,
-    "formatted_countdown": "12h 01m 16s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "13 Dec, 01:28 AM IST"
+    "next_slot_iso": "2026-12-13T14:00:00+00:00",
+    "seconds_remaining": 19907,
+    "formatted_countdown": "05h 31m 47s",
+    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
+    "now_ist": "13 Dec, 01:58 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2006,
-    "total_views": 2359384,
+    "total_views": 2359408,
     "total_likes": 20274,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12583.4,
+      "watch_time_hours": 12583.6,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214489
+    "avg_views_per_channel": 214492
   },
   "issues": [],
   "channels": [
@@ -181,43 +181,43 @@
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 38.7
-          },
-          {
-            "country": "Uzbekistan",
-            "code": "UZ",
-            "flag": "🇺🇿",
-            "percent": 16.3
+            "percent": 36.9
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 15.1
+            "percent": 17.1
+          },
+          {
+            "country": "Uzbekistan",
+            "code": "UZ",
+            "flag": "🇺🇿",
+            "percent": 15.6
           },
           {
             "country": "Vietnam",
             "code": "VN",
             "flag": "🇻🇳",
-            "percent": 6.3
+            "percent": 7.1
           },
           {
-            "country": "Philippines",
-            "code": "PH",
-            "flag": "🇵🇭",
-            "percent": 6.0
+            "country": "United States",
+            "code": "US",
+            "flag": "🇺🇸",
+            "percent": 6.2
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 17.6
+            "percent": 17.1
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 2.4
+            "percent": 2.5
           },
           {
             "range": "18–24 years",
@@ -225,28 +225,28 @@
           },
           {
             "range": "25–34 years",
-            "percent": 31.0
+            "percent": 31.6
           },
           {
             "range": "35–44 years",
-            "percent": 20.7
+            "percent": 20.5
           },
           {
             "range": "45–54 years",
-            "percent": 12.9
-          },
-          {
-            "range": "55–64 years",
             "percent": 12.0
           },
           {
+            "range": "55–64 years",
+            "percent": 11.7
+          },
+          {
             "range": "65+ years",
-            "percent": 13.2
+            "percent": 14.0
           }
         ],
         "gender": {
-          "male": 72.3,
-          "female": 27.7
+          "male": 70.1,
+          "female": 29.9
         },
         "traffic_sources": [
           {
@@ -357,7 +357,7 @@
       "stock_status": "Plentiful (30.0 days)",
       "stock_color": "#10B981",
       "latest_run_status": "success",
-      "latest_run_time": "2026-12-12T11:39:55.262551+00:00",
+      "latest_run_time": "2026-12-13T06:00:41.812036+00:00",
       "latest_uploaded_video": {
         "title": "This spider calculates jumps like a fighter pilot 🤯 #Shorts",
         "youtube_id": "3DnWSoNHNOc",
@@ -1980,44 +1980,44 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636462,
+      "total_views": 1636475,
       "channel_total_videos": 85,
       "avg_views_per_video": 19253,
       "engagement_rate": 0.8,
       "total_likes": 8874,
       "analytics": {
-        "watch_time_hours": 8727.8,
+        "watch_time_hours": 8727.9,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 25.8
+            "percent": 25.6
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 21.6
+            "percent": 21.9
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 14.4
+            "percent": 14.6
           },
           {
             "country": "Uzbekistan",
             "code": "UZ",
             "flag": "🇺🇿",
-            "percent": 10.4
+            "percent": 10.0
           },
           {
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 9.3
+            "percent": 9.4
           },
           {
             "country": "Other countries",
@@ -2037,7 +2037,7 @@
           },
           {
             "range": "25–34 years",
-            "percent": 16.7
+            "percent": 16.6
           },
           {
             "range": "35–44 years",
@@ -2053,7 +2053,7 @@
           },
           {
             "range": "65+ years",
-            "percent": 29.0
+            "percent": 29.2
           }
         ],
         "gender": {
@@ -2208,7 +2208,7 @@
           "studio_url": "https://studio.youtube.com/video/tyQ4y6uqLHQ/edit",
           "uploaded_at": "2026-10-22T00:46:18Z",
           "thumbnail": "https://i.ytimg.com/vi/tyQ4y6uqLHQ/mqdefault.jpg",
-          "views": 46659,
+          "views": 46660,
           "likes": 402,
           "comments": 0,
           "is_clean": true,
@@ -2240,7 +2240,7 @@
           "studio_url": "https://studio.youtube.com/video/dbOAeZqeptM/edit",
           "uploaded_at": "2026-10-21T00:42:57Z",
           "thumbnail": "https://i.ytimg.com/vi/dbOAeZqeptM/mqdefault.jpg",
-          "views": 42943,
+          "views": 42947,
           "likes": 136,
           "comments": 2,
           "is_clean": true,
@@ -2928,7 +2928,7 @@
           "studio_url": "https://studio.youtube.com/video/r_RTNW2Moio/edit",
           "uploaded_at": "2026-09-26T13:03:56Z",
           "thumbnail": "https://i.ytimg.com/vi/r_RTNW2Moio/mqdefault.jpg",
-          "views": 25516,
+          "views": 25522,
           "likes": 204,
           "comments": 0,
           "is_clean": true,
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142880,
+          "views": 142882,
           "likes": 371,
           "comments": 0,
           "is_clean": true,
@@ -3184,7 +3184,7 @@
           "title": "That Championship Belt Changed The Whole Faceoff #PowerSlap #SlapFight #Championship #CombatSports #",
           "uploaded_at": "2026-09-17T14:11:02Z",
           "thumbnail": "https://i.ytimg.com/vi/D8s-tKl9wSg/mqdefault.jpg",
-          "views": 13170,
+          "views": 13173,
           "likes": 175,
           "comments": 5,
           "upload_status": "processed",
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563743,
+          "views": 563744,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 27991,
+      "total_views": 27993,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-12T11:59:51.114288+00:00",
+      "latest_run_time": "2026-12-13T06:28:25.421624+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -4660,7 +4660,7 @@
           "studio_url": "https://studio.youtube.com/video/3bQKBLA6hlg/edit",
           "uploaded_at": "2026-10-24T18:49:56.505337+00:00",
           "thumbnail": "https://i.ytimg.com/vi/3bQKBLA6hlg/mqdefault.jpg",
-          "views": 1051,
+          "views": 1052,
           "likes": 13,
           "comments": 0,
           "is_clean": true,
@@ -4708,7 +4708,7 @@
           "studio_url": "https://studio.youtube.com/video/82l_r07hTb8/edit",
           "uploaded_at": "2026-10-23T01:01:00.192461+00:00",
           "thumbnail": "https://i.ytimg.com/vi/82l_r07hTb8/mqdefault.jpg",
-          "views": 1570,
+          "views": 1571,
           "likes": 51,
           "comments": 0,
           "is_clean": true,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 626,
+          "views": 627,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286680,
+      "total_views": 286681,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -5225,72 +5225,72 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 39.5
-          },
-          {
-            "country": "United Kingdom",
-            "code": "GB",
-            "flag": "🇬🇧",
-            "percent": 29.9
+            "percent": 46.4
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 15.8
+            "percent": 38.6
           },
           {
-            "country": "Australia",
-            "code": "AU",
-            "flag": "🇦🇺",
-            "percent": 5.5
+            "country": "United Kingdom",
+            "code": "GB",
+            "flag": "🇬🇧",
+            "percent": 6.4
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 4.5
+            "percent": 3.1
+          },
+          {
+            "country": "DZ",
+            "code": "DZ",
+            "flag": "🌐",
+            "percent": 1.9
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 4.8
+            "percent": 3.6
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 8.4
+            "percent": 5.3
           },
           {
             "range": "18–24 years",
-            "percent": 5.5
+            "percent": 4.7
           },
           {
             "range": "25–34 years",
-            "percent": 38.2
+            "percent": 40.2
           },
           {
             "range": "35–44 years",
-            "percent": 31.4
+            "percent": 34.5
           },
           {
             "range": "45–54 years",
-            "percent": 7.8
+            "percent": 8.2
           },
           {
             "range": "55–64 years",
-            "percent": 3.8
+            "percent": 2.1
           },
           {
             "range": "65+ years",
-            "percent": 5.0
+            "percent": 4.8
           }
         ],
         "gender": {
-          "male": 34.1,
-          "female": 65.9
+          "male": 35.4,
+          "female": 64.6
         },
         "traffic_sources": [
           {
@@ -5472,7 +5472,7 @@
           "studio_url": "https://studio.youtube.com/video/EBvfOJgASo8/edit",
           "uploaded_at": "2026-11-13T22:13:19Z",
           "thumbnail": "https://i.ytimg.com/vi/EBvfOJgASo8/mqdefault.jpg",
-          "views": 22504,
+          "views": 22505,
           "likes": 118,
           "comments": 2,
           "is_clean": true,
@@ -5712,7 +5712,7 @@
           "studio_url": "https://studio.youtube.com/video/AgAsOEf0fIk/edit",
           "uploaded_at": "2026-11-10T00:28:11Z",
           "thumbnail": "https://i.ytimg.com/vi/AgAsOEf0fIk/mqdefault.jpg",
-          "views": 4892,
+          "views": 4893,
           "likes": 29,
           "comments": 0,
           "is_clean": true,
@@ -8003,7 +8003,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 27,
-      "total_views": 19368,
+      "total_views": 19370,
       "channel_total_videos": 74,
       "uploaded_count": 73,
       "drive_queue_count": 0,
@@ -8061,13 +8061,13 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 32.1
+            "percent": 31.7
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 24.8
+            "percent": 25.0
           },
           {
             "country": "India",
@@ -8079,7 +8079,7 @@
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 10.2
+            "percent": 10.3
           },
           {
             "country": "Uzbekistan",
@@ -8091,13 +8091,13 @@
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 13.9
+            "percent": 14.0
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 6.4
+            "percent": 6.3
           },
           {
             "range": "18–24 years",
@@ -8105,7 +8105,7 @@
           },
           {
             "range": "25–34 years",
-            "percent": 40.0
+            "percent": 40.3
           },
           {
             "range": "35–44 years",
@@ -8117,16 +8117,16 @@
           },
           {
             "range": "55–64 years",
-            "percent": 5.3
+            "percent": 5.2
           },
           {
             "range": "65+ years",
-            "percent": 4.0
+            "percent": 3.9
           }
         ],
         "gender": {
-          "male": 45.5,
-          "female": 54.5
+          "male": 45.3,
+          "female": 54.7
         },
         "watch_time_hours": 103.3
       },
@@ -11575,7 +11575,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 603,
-      "total_views": 257259,
+      "total_views": 257262,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -11633,70 +11633,70 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 62.4
+            "percent": 56.4
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 11.8
-          },
-          {
-            "country": "United Kingdom",
-            "code": "GB",
-            "flag": "🇬🇧",
-            "percent": 5.5
-          },
-          {
-            "country": "India",
-            "code": "IN",
-            "flag": "🇮🇳",
-            "percent": 5.5
+            "percent": 15.1
           },
           {
             "country": "Japan",
             "code": "JP",
             "flag": "🇯🇵",
-            "percent": 4.8
+            "percent": 6.1
+          },
+          {
+            "country": "India",
+            "code": "IN",
+            "flag": "🇮🇳",
+            "percent": 5.4
+          },
+          {
+            "country": "United Kingdom",
+            "code": "GB",
+            "flag": "🇬🇧",
+            "percent": 5.3
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 10.0
+            "percent": 11.7
           }
         ],
         "age_distribution": [
           {
             "range": "18–24 years",
-            "percent": 1.9
+            "percent": 2.3
           },
           {
             "range": "25–34 years",
-            "percent": 36.4
+            "percent": 37.8
           },
           {
             "range": "35–44 years",
-            "percent": 27.7
+            "percent": 30.1
           },
           {
             "range": "45–54 years",
-            "percent": 12.2
+            "percent": 10.9
           },
           {
             "range": "55–64 years",
-            "percent": 12.6
+            "percent": 11.3
           },
           {
             "range": "65+ years",
-            "percent": 9.2
+            "percent": 7.6
           }
         ],
         "gender": {
-          "male": 82.8,
-          "female": 17.2
+          "male": 81.6,
+          "female": 18.4
         },
-        "watch_time_hours": 1372.0
+        "watch_time_hours": 1372.1
       },
       "uploaded_videos": [
         {
@@ -12314,7 +12314,7 @@
           "studio_url": "https://studio.youtube.com/video/hS2HHHFeWEM/edit",
           "uploaded_at": "2026-11-12T00:54:33Z",
           "thumbnail": "https://i.ytimg.com/vi/hS2HHHFeWEM/mqdefault.jpg",
-          "views": 26546,
+          "views": 26547,
           "likes": 663,
           "comments": 1,
           "is_clean": true,
@@ -12378,7 +12378,7 @@
           "studio_url": "https://studio.youtube.com/video/DN2huC6MWiI/edit",
           "uploaded_at": "2026-11-09T07:17:45Z",
           "thumbnail": "https://i.ytimg.com/vi/DN2huC6MWiI/mqdefault.jpg",
-          "views": 1841,
+          "views": 1842,
           "likes": 49,
           "comments": 1,
           "is_clean": true,
@@ -13178,7 +13178,7 @@
           "studio_url": "https://studio.youtube.com/video/MQZ8gXWkNis/edit",
           "uploaded_at": "2026-09-28T08:26:01Z",
           "thumbnail": "https://i.ytimg.com/vi/MQZ8gXWkNis/mqdefault.jpg",
-          "views": 63257,
+          "views": 63258,
           "likes": 1386,
           "comments": 2,
           "is_clean": true,
@@ -14499,7 +14499,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 30,
-      "total_views": 6413,
+      "total_views": 6416,
       "channel_total_videos": 80,
       "uploaded_count": 70,
       "drive_queue_count": 0,
