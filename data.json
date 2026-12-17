@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-17T16:50:51.383884+00:00",
+  "timestamp": "2026-12-17T21:00:20.022368+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-18T08:00:00+00:00",
-    "seconds_remaining": 54548,
-    "formatted_countdown": "15h 09m 08s",
+    "seconds_remaining": 39579,
+    "formatted_countdown": "10h 59m 39s",
     "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "17 Dec, 10:20 PM IST"
+    "now_ist": "18 Dec, 02:30 AM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359569,
+    "total_views": 2359577,
     "total_likes": 20270,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12584.3,
+      "watch_time_hours": 12584.4,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214506
+    "avg_views_per_channel": 214507
   },
   "issues": [],
   "channels": [
@@ -357,7 +357,7 @@
       "stock_status": "Plentiful (30.0 days)",
       "stock_color": "#10B981",
       "latest_run_status": "success",
-      "latest_run_time": "2026-12-17T02:00:23.936296+00:00",
+      "latest_run_time": "2026-12-17T19:50:27.658041+00:00",
       "latest_uploaded_video": {
         "title": "This spider calculates jumps like a fighter pilot 🤯 #Shorts",
         "youtube_id": "3DnWSoNHNOc",
@@ -1980,13 +1980,13 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636544,
+      "total_views": 1636550,
       "channel_total_videos": 85,
       "avg_views_per_video": 19254,
       "engagement_rate": 0.8,
       "total_likes": 8873,
       "analytics": {
-        "watch_time_hours": 8728.2,
+        "watch_time_hours": 8728.3,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -3771,7 +3771,7 @@
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-17T02:52:39.825110+00:00",
+      "latest_run_time": "2026-12-17T20:36:44.399070+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286691,
+      "total_views": 286693,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -17122,7 +17122,7 @@
           "studio_url": "https://studio.youtube.com/video/HLlUVp3Nvi8/edit",
           "uploaded_at": "2026-09-30T17:01:48Z",
           "thumbnail": "https://i.ytimg.com/vi/HLlUVp3Nvi8/mqdefault.jpg",
-          "views": 3,
+          "views": 4,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
