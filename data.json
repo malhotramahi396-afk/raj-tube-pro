@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-17T21:00:20.022368+00:00",
+  "timestamp": "2026-12-18T00:25:46.844877+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-18T08:00:00+00:00",
-    "seconds_remaining": 39579,
-    "formatted_countdown": "10h 59m 39s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "18 Dec, 02:30 AM IST"
+    "seconds_remaining": 27253,
+    "formatted_countdown": "07h 34m 13s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "18 Dec, 05:55 AM IST"
   },
   "summary": {
     "total_channels": 11,
@@ -15,7 +15,7 @@
     "total_in_queue": 36,
     "total_subscribers": 2005,
     "total_views": 2359577,
-    "total_likes": 20270,
+    "total_likes": 20269,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
     "system_health": "All Systems Operational (11 Channels Active 1-11)",
@@ -1999,13 +1999,13 @@
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 22.3
+            "percent": 22.5
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 14.5
+            "percent": 14.3
           },
           {
             "country": "Uzbekistan",
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142904,
+          "views": 142905,
           "likes": 371,
           "comments": 0,
           "is_clean": true,
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563750,
+          "views": 563751,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 641,
+          "views": 642,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -8053,7 +8053,7 @@
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 12.5
+            "percent": 12.6
           },
           {
             "country": "Philippines",
@@ -8071,7 +8071,7 @@
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 14.0
+            "percent": 13.9
           }
         ],
         "age_distribution": [
@@ -8081,11 +8081,11 @@
           },
           {
             "range": "18–24 years",
-            "percent": 8.4
+            "percent": 8.5
           },
           {
             "range": "25–34 years",
-            "percent": 40.3
+            "percent": 40.4
           },
           {
             "range": "35–44 years",
@@ -8097,7 +8097,7 @@
           },
           {
             "range": "55–64 years",
-            "percent": 5.2
+            "percent": 5.1
           },
           {
             "range": "65+ years",
@@ -8105,8 +8105,8 @@
           }
         ],
         "gender": {
-          "male": 45.2,
-          "female": 54.8
+          "male": 45.1,
+          "female": 54.9
         },
         "watch_time_hours": 103.3
       },
@@ -11610,71 +11610,71 @@
         "verified_source": "YouTube Analytics API (100% Genuine)",
         "top_countries": [
           {
-            "country": "United States",
-            "code": "US",
-            "flag": "🇺🇸",
-            "percent": 34.2
-          },
-          {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 28.6
+            "percent": 32.4
+          },
+          {
+            "country": "United States",
+            "code": "US",
+            "flag": "🇺🇸",
+            "percent": 28.5
           },
           {
             "country": "Japan",
             "code": "JP",
             "flag": "🇯🇵",
-            "percent": 9.4
+            "percent": 10.6
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 9.1
+            "percent": 10.3
           },
           {
             "country": "Uzbekistan",
             "code": "UZ",
             "flag": "🇺🇿",
-            "percent": 6.9
+            "percent": 7.9
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 11.8
+            "percent": 10.3
           }
         ],
         "age_distribution": [
           {
             "range": "18–24 years",
-            "percent": 3.5
+            "percent": 4.0
           },
           {
             "range": "25–34 years",
-            "percent": 42.3
+            "percent": 39.1
           },
           {
             "range": "35–44 years",
-            "percent": 32.5
+            "percent": 32.7
           },
           {
             "range": "45–54 years",
-            "percent": 11.4
+            "percent": 12.9
           },
           {
             "range": "55–64 years",
-            "percent": 5.9
+            "percent": 6.6
           },
           {
             "range": "65+ years",
-            "percent": 4.2
+            "percent": 4.7
           }
         ],
         "gender": {
-          "male": 71.3,
-          "female": 28.7
+          "male": 67.9,
+          "female": 32.1
         },
         "watch_time_hours": 1372.2
       },
@@ -12294,7 +12294,7 @@
           "studio_url": "https://studio.youtube.com/video/hS2HHHFeWEM/edit",
           "uploaded_at": "2026-11-12T00:54:33Z",
           "thumbnail": "https://i.ytimg.com/vi/hS2HHHFeWEM/mqdefault.jpg",
-          "views": 26547,
+          "views": 26548,
           "likes": 663,
           "comments": 1,
           "is_clean": true,
@@ -13207,7 +13207,7 @@
           "uploaded_at": "2026-09-23T16:32:45Z",
           "thumbnail": "https://i.ytimg.com/vi/k2m4cIqVDwI/mqdefault.jpg",
           "views": 2135,
-          "likes": 89,
+          "likes": 88,
           "comments": 0,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -13246,7 +13246,7 @@
         "channel_name": "Godfather Sins",
         "is_blocked": false
       },
-      "total_likes": 6717,
+      "total_likes": 6716,
       "avg_views_per_video": 2680,
       "stock_status": "Plentiful (28.0 days)",
       "stock_color": "#10B981"
