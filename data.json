@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-19T21:02:47.955666+00:00",
+  "timestamp": "2026-12-19T23:58:18.064754+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-20T08:00:00+00:00",
-    "seconds_remaining": 39432,
-    "formatted_countdown": "10h 57m 12s",
+    "seconds_remaining": 28901,
+    "formatted_countdown": "08h 01m 41s",
     "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "20 Dec, 02:32 AM IST"
+    "now_ist": "20 Dec, 05:28 AM IST"
   },
   "summary": {
     "total_channels": 11,
