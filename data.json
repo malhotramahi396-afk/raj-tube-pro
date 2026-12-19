@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-19T01:05:55.762644+00:00",
+  "timestamp": "2026-12-19T06:50:02.840021+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-19T08:00:00+00:00",
-    "seconds_remaining": 24844,
-    "formatted_countdown": "06h 54m 04s",
+    "seconds_remaining": 4197,
+    "formatted_countdown": "01h 09m 57s",
     "slot_label": "01:30 PM IST (Lunch Break Window)",
-    "now_ist": "19 Dec, 06:35 AM IST"
+    "now_ist": "19 Dec, 12:20 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359595,
+    "total_views": 2359601,
     "total_likes": 20269,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12584.5,
+      "watch_time_hours": 12584.6,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -622,7 +622,7 @@
           "studio_url": "https://studio.youtube.com/video/79Zcdaq4Zfk/edit",
           "uploaded_at": "2026-10-14T21:51:14Z",
           "thumbnail": "https://i.ytimg.com/vi/79Zcdaq4Zfk/mqdefault.jpg",
-          "views": 973,
+          "views": 975,
           "likes": 8,
           "comments": 0,
           "is_clean": true,
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28039,
+      "total_views": 28045,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-18T20:34:43.771898+00:00",
+      "latest_run_time": "2026-12-19T01:43:42.335522+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -3882,7 +3882,7 @@
           "male": 48.2,
           "female": 51.8
         },
-        "watch_time_hours": 149.5
+        "watch_time_hours": 149.6
       },
       "uploaded_videos": [
         {
@@ -3892,7 +3892,7 @@
           "studio_url": "https://studio.youtube.com/video/Qizt3gBY8kw/edit",
           "uploaded_at": "2026-11-19T03:53:15.707162+00:00",
           "thumbnail": "https://i.ytimg.com/vi/Qizt3gBY8kw/mqdefault.jpg",
-          "views": 5,
+          "views": 6,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 647,
+          "views": 648,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5174,7 +5174,7 @@
         "studio_url": "https://studio.youtube.com/video/Qizt3gBY8kw/edit",
         "uploaded_at": "2026-11-19T03:53:15.707162+00:00",
         "thumbnail": "https://i.ytimg.com/vi/Qizt3gBY8kw/mqdefault.jpg",
-        "views": 5,
+        "views": 6,
         "likes": 0,
         "comments": 0,
         "is_clean": true,
