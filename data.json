@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-20T20:15:22.654698+00:00",
+  "timestamp": "2026-12-20T23:46:55.917746+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-21T08:00:00+00:00",
-    "seconds_remaining": 42277,
-    "formatted_countdown": "11h 44m 37s",
+    "seconds_remaining": 29584,
+    "formatted_countdown": "08h 13m 04s",
     "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "21 Dec, 01:45 AM IST"
+    "now_ist": "21 Dec, 05:16 AM IST"
   },
   "summary": {
     "total_channels": 11,
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563757,
+          "views": 563758,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -11918,7 +11918,7 @@
           "studio_url": "https://studio.youtube.com/video/g1yQ0CqG2UA/edit",
           "uploaded_at": "2026-11-25T02:40:47Z",
           "thumbnail": "https://i.ytimg.com/vi/g1yQ0CqG2UA/mqdefault.jpg",
-          "views": 6086,
+          "views": 6087,
           "likes": 143,
           "comments": 0,
           "is_clean": true,
