@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-20T10:40:25.923103+00:00",
+  "timestamp": "2026-12-20T16:00:39.078335+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-20T14:00:00+00:00",
-    "seconds_remaining": 11974,
-    "formatted_countdown": "03h 19m 34s",
-    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
-    "now_ist": "20 Dec, 04:10 PM IST"
+    "next_slot_iso": "2026-12-21T08:00:00+00:00",
+    "seconds_remaining": 57560,
+    "formatted_countdown": "15h 59m 20s",
+    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
+    "now_ist": "20 Dec, 09:30 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359654,
+    "total_views": 2359660,
     "total_likes": 20268,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214514
+    "avg_views_per_channel": 214515
   },
   "issues": [],
   "channels": [
@@ -3765,7 +3765,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28051,
+      "total_views": 28055,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 652,
+          "views": 654,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -4964,7 +4964,7 @@
           "studio_url": "https://studio.youtube.com/video/LWj7Ti5NJ3M/edit",
           "uploaded_at": "2026-10-11T23:09:30Z",
           "thumbnail": "https://i.ytimg.com/vi/LWj7Ti5NJ3M/mqdefault.jpg",
-          "views": 1580,
+          "views": 1581,
           "likes": 55,
           "comments": 0,
           "is_clean": true,
@@ -7983,7 +7983,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 27,
-      "total_views": 19384,
+      "total_views": 19386,
       "channel_total_videos": 74,
       "uploaded_count": 73,
       "drive_queue_count": 0,
@@ -11838,7 +11838,7 @@
           "studio_url": "https://studio.youtube.com/video/VctrFvIN40s/edit",
           "uploaded_at": "2026-11-27T09:10:50Z",
           "thumbnail": "https://i.ytimg.com/vi/VctrFvIN40s/mqdefault.jpg",
-          "views": 46173,
+          "views": 46175,
           "likes": 1196,
           "comments": 9,
           "is_clean": true,
