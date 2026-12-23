@@ -1,21 +1,21 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-23T10:43:17.750208+00:00",
+  "timestamp": "2026-12-23T17:47:47.398538+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-23T14:00:00+00:00",
-    "seconds_remaining": 11802,
-    "formatted_countdown": "03h 16m 42s",
-    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
-    "now_ist": "23 Dec, 04:13 PM IST"
+    "next_slot_iso": "2026-12-24T08:00:00+00:00",
+    "seconds_remaining": 51132,
+    "formatted_countdown": "14h 12m 12s",
+    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
+    "now_ist": "23 Dec, 11:17 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359751,
-    "total_likes": 20268,
+    "total_views": 2359764,
+    "total_likes": 20269,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
     "system_health": "All Systems Operational (11 Channels Active 1-11)",
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12585.3,
+      "watch_time_hours": 12585.4,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214523
+    "avg_views_per_channel": 214524
   },
   "issues": [],
   "channels": [
@@ -1980,13 +1980,13 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636602,
+      "total_views": 1636605,
       "channel_total_videos": 85,
       "avg_views_per_video": 19254,
       "engagement_rate": 0.8,
-      "total_likes": 8873,
+      "total_likes": 8874,
       "analytics": {
-        "watch_time_hours": 8728.5,
+        "watch_time_hours": 8728.6,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -3008,8 +3008,8 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142917,
-          "likes": 371,
+          "views": 142918,
+          "likes": 372,
           "comments": 0,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 662,
+          "views": 664,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286727,
+      "total_views": 286728,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -6556,7 +6556,7 @@
           "studio_url": "https://studio.youtube.com/video/OOZBX7RZS8g/edit",
           "uploaded_at": "2026-10-19T01:12:54Z",
           "thumbnail": "https://i.ytimg.com/vi/OOZBX7RZS8g/mqdefault.jpg",
-          "views": 1513,
+          "views": 1512,
           "likes": 16,
           "comments": 0,
           "is_clean": true,
@@ -11555,7 +11555,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 602,
-      "total_views": 257324,
+      "total_views": 257333,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -12326,7 +12326,7 @@
           "studio_url": "https://studio.youtube.com/video/fNF8oTrdHl4/edit",
           "uploaded_at": "2026-11-10T01:46:29Z",
           "thumbnail": "https://i.ytimg.com/vi/fNF8oTrdHl4/mqdefault.jpg",
-          "views": 452,
+          "views": 453,
           "likes": 45,
           "comments": 0,
           "is_clean": true,
