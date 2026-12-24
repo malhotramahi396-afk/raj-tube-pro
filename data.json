@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-23T22:43:51.804349+00:00",
+  "timestamp": "2026-12-24T03:04:41.304052+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-24T08:00:00+00:00",
-    "seconds_remaining": 33368,
-    "formatted_countdown": "09h 16m 08s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "24 Dec, 04:13 AM IST"
+    "seconds_remaining": 17718,
+    "formatted_countdown": "04h 55m 18s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "24 Dec, 08:34 AM IST"
   },
   "summary": {
     "total_channels": 11,
@@ -357,7 +357,7 @@
       "stock_status": "Plentiful (30.0 days)",
       "stock_color": "#10B981",
       "latest_run_status": "success",
-      "latest_run_time": "2026-12-23T20:49:14.014867+00:00",
+      "latest_run_time": "2026-12-24T02:10:00.593863+00:00",
       "latest_uploaded_video": {
         "title": "This spider calculates jumps like a fighter pilot 🤯 #Shorts",
         "youtube_id": "3DnWSoNHNOc",
@@ -1993,43 +1993,43 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 27.4
+            "percent": 29.8
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 20.8
+            "percent": 18.5
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 12.6
-          },
-          {
-            "country": "Uzbekistan",
-            "code": "UZ",
-            "flag": "🇺🇿",
-            "percent": 10.0
+            "percent": 12.0
           },
           {
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 9.8
+            "percent": 10.3
+          },
+          {
+            "country": "Philippines",
+            "code": "PH",
+            "flag": "🇵🇭",
+            "percent": 9.2
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 19.4
+            "percent": 20.2
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 2.1
+            "percent": 2.2
           },
           {
             "range": "18–24 years",
@@ -2041,11 +2041,11 @@
           },
           {
             "range": "35–44 years",
-            "percent": 14.1
+            "percent": 14.5
           },
           {
             "range": "45–54 years",
-            "percent": 13.3
+            "percent": 13.6
           },
           {
             "range": "55–64 years",
@@ -2053,12 +2053,12 @@
           },
           {
             "range": "65+ years",
-            "percent": 31.4
+            "percent": 30.4
           }
         ],
         "gender": {
-          "male": 85.9,
-          "female": 14.1
+          "male": 85.8,
+          "female": 14.2
         },
         "traffic_sources": [
           {
@@ -3184,7 +3184,7 @@
           "title": "That Championship Belt Changed The Whole Faceoff #PowerSlap #SlapFight #Championship #CombatSports #",
           "uploaded_at": "2026-09-17T14:11:02Z",
           "thumbnail": "https://i.ytimg.com/vi/D8s-tKl9wSg/mqdefault.jpg",
-          "views": 13192,
+          "views": 13196,
           "likes": 175,
           "comments": 5,
           "upload_status": "processed",
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563763,
+          "views": 563766,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -3771,7 +3771,7 @@
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-23T21:22:18.613547+00:00",
+      "latest_run_time": "2026-12-24T02:56:50.940127+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 664,
+          "views": 665,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -8047,7 +8047,7 @@
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 25.5
+            "percent": 25.4
           },
           {
             "country": "India",
@@ -8071,7 +8071,7 @@
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 14.1
+            "percent": 14.2
           }
         ],
         "age_distribution": [
@@ -8089,11 +8089,11 @@
           },
           {
             "range": "35–44 years",
-            "percent": 27.0
+            "percent": 26.9
           },
           {
             "range": "45–54 years",
-            "percent": 8.9
+            "percent": 8.8
           },
           {
             "range": "55–64 years",
@@ -11610,40 +11610,16 @@
         "verified_source": "YouTube Analytics API (100% Genuine)",
         "top_countries": [
           {
-            "country": "Indonesia",
-            "code": "ID",
-            "flag": "🇮🇩",
-            "percent": 33.2
-          },
-          {
-            "country": "Philippines",
-            "code": "PH",
-            "flag": "🇵🇭",
-            "percent": 16.6
-          },
-          {
-            "country": "Uzbekistan",
-            "code": "UZ",
-            "flag": "🇺🇿",
-            "percent": 16.6
-          },
-          {
-            "country": "United States",
-            "code": "US",
-            "flag": "🇺🇸",
-            "percent": 13.6
-          },
-          {
-            "country": "Thailand",
-            "code": "TH",
-            "flag": "🇹🇭",
-            "percent": 12.6
+            "country": "India",
+            "code": "IN",
+            "flag": "🇮🇳",
+            "percent": 100.0
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 7.4
+            "percent": 0
           }
         ],
         "age_distribution": [
@@ -11657,8 +11633,8 @@
           }
         ],
         "gender": {
-          "male": 55.9,
-          "female": 44.1
+          "male": 70.0,
+          "female": 30.0
         },
         "watch_time_hours": 1372.4
       },
@@ -12118,7 +12094,7 @@
           "studio_url": "https://studio.youtube.com/video/ZwGuS3laRs0/edit",
           "uploaded_at": "2026-11-17T08:36:42Z",
           "thumbnail": "https://i.ytimg.com/vi/ZwGuS3laRs0/mqdefault.jpg",
-          "views": 1505,
+          "views": 1506,
           "likes": 29,
           "comments": 0,
           "is_clean": true,
