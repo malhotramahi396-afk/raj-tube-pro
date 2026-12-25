@@ -1,21 +1,21 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-25T02:56:32.204244+00:00",
+  "timestamp": "2026-12-25T10:10:32.290071+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-25T08:00:00+00:00",
-    "seconds_remaining": 18207,
-    "formatted_countdown": "05h 03m 27s",
-    "slot_label": "01:30 PM IST (Lunch Break Window)",
-    "now_ist": "25 Dec, 08:26 AM IST"
+    "next_slot_iso": "2026-12-25T14:00:00+00:00",
+    "seconds_remaining": 13767,
+    "formatted_countdown": "03h 49m 27s",
+    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
+    "now_ist": "25 Dec, 03:40 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359817,
-    "total_likes": 20269,
+    "total_views": 2359840,
+    "total_likes": 20268,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
     "system_health": "All Systems Operational (11 Channels Active 1-11)",
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12585.6,
+      "watch_time_hours": 12585.8,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214529
+    "avg_views_per_channel": 214531
   },
   "issues": [],
   "channels": [
@@ -1980,13 +1980,13 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636619,
+      "total_views": 1636631,
       "channel_total_videos": 85,
-      "avg_views_per_video": 19254,
+      "avg_views_per_video": 19255,
       "engagement_rate": 0.8,
       "total_likes": 8874,
       "analytics": {
-        "watch_time_hours": 8728.6,
+        "watch_time_hours": 8728.7,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -3184,7 +3184,7 @@
           "title": "That Championship Belt Changed The Whole Faceoff #PowerSlap #SlapFight #Championship #CombatSports #",
           "uploaded_at": "2026-09-17T14:11:02Z",
           "thumbnail": "https://i.ytimg.com/vi/D8s-tKl9wSg/mqdefault.jpg",
-          "views": 13200,
+          "views": 13202,
           "likes": 175,
           "comments": 5,
           "upload_status": "processed",
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563769,
+          "views": 563771,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -4644,7 +4644,7 @@
           "studio_url": "https://studio.youtube.com/video/p5qmgxkeMPM/edit",
           "uploaded_at": "2026-10-25T00:35:07.900465+00:00",
           "thumbnail": "https://i.ytimg.com/vi/p5qmgxkeMPM/mqdefault.jpg",
-          "views": 1052,
+          "views": 1053,
           "likes": 16,
           "comments": 1,
           "is_clean": true,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286730,
+      "total_views": 286731,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -6380,7 +6380,7 @@
           "studio_url": "https://studio.youtube.com/video/X794Va4ditM/edit",
           "uploaded_at": "2026-10-24T19:03:51Z",
           "thumbnail": "https://i.ytimg.com/vi/X794Va4ditM/mqdefault.jpg",
-          "views": 1032,
+          "views": 1033,
           "likes": 7,
           "comments": 1,
           "is_clean": true,
@@ -6412,7 +6412,7 @@
           "studio_url": "https://studio.youtube.com/video/mu17759NPtE/edit",
           "uploaded_at": "2026-10-23T20:07:36Z",
           "thumbnail": "https://i.ytimg.com/vi/mu17759NPtE/mqdefault.jpg",
-          "views": 22374,
+          "views": 22375,
           "likes": 67,
           "comments": 0,
           "is_clean": true,
@@ -7983,7 +7983,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 27,
-      "total_views": 19386,
+      "total_views": 19387,
       "channel_total_videos": 74,
       "uploaded_count": 73,
       "drive_queue_count": 0,
@@ -11555,7 +11555,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 602,
-      "total_views": 257346,
+      "total_views": 257354,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -11636,7 +11636,7 @@
           "male": 70.0,
           "female": 30.0
         },
-        "watch_time_hours": 1372.5
+        "watch_time_hours": 1372.6
       },
       "uploaded_videos": [
         {
@@ -11646,7 +11646,7 @@
           "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
           "uploaded_at": "2026-12-03T19:47:53Z",
           "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-          "views": 33492,
+          "views": 33493,
           "likes": 774,
           "comments": 3,
           "is_clean": true,
@@ -11807,7 +11807,7 @@
           "uploaded_at": "2026-11-27T09:10:50Z",
           "thumbnail": "https://i.ytimg.com/vi/VctrFvIN40s/mqdefault.jpg",
           "views": 46177,
-          "likes": 1196,
+          "likes": 1195,
           "comments": 9,
           "is_clean": true,
           "health_badge": "100% CLEAN",
@@ -12094,7 +12094,7 @@
           "studio_url": "https://studio.youtube.com/video/ZwGuS3laRs0/edit",
           "uploaded_at": "2026-11-17T08:36:42Z",
           "thumbnail": "https://i.ytimg.com/vi/ZwGuS3laRs0/mqdefault.jpg",
-          "views": 1514,
+          "views": 1515,
           "likes": 29,
           "comments": 0,
           "is_clean": true,
@@ -13197,7 +13197,7 @@
         "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
         "uploaded_at": "2026-12-03T19:47:53Z",
         "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-        "views": 33492,
+        "views": 33493,
         "likes": 774,
         "comments": 3,
         "is_clean": true,
@@ -13206,7 +13206,7 @@
         "channel_name": "Godfather Sins",
         "is_blocked": false
       },
-      "total_likes": 6716,
+      "total_likes": 6715,
       "avg_views_per_video": 2681,
       "stock_status": "Plentiful (28.0 days)",
       "stock_color": "#10B981"
@@ -14439,7 +14439,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 30,
-      "total_views": 6419,
+      "total_views": 6420,
       "channel_total_videos": 80,
       "uploaded_count": 70,
       "drive_queue_count": 0,
