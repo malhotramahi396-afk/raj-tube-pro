@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-24T22:38:00.733533+00:00",
+  "timestamp": "2026-12-25T02:56:32.204244+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-25T08:00:00+00:00",
-    "seconds_remaining": 33719,
-    "formatted_countdown": "09h 21m 59s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "25 Dec, 04:08 AM IST"
+    "seconds_remaining": 18207,
+    "formatted_countdown": "05h 03m 27s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "25 Dec, 08:26 AM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359815,
+    "total_views": 2359817,
     "total_likes": 20269,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -357,7 +357,7 @@
       "stock_status": "Plentiful (30.0 days)",
       "stock_color": "#10B981",
       "latest_run_status": "success",
-      "latest_run_time": "2026-12-24T20:45:31.209721+00:00",
+      "latest_run_time": "2026-12-25T02:03:42.211483+00:00",
       "latest_uploaded_video": {
         "title": "This spider calculates jumps like a fighter pilot 🤯 #Shorts",
         "youtube_id": "3DnWSoNHNOc",
@@ -1993,59 +1993,59 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 29.8
+            "percent": 32.0
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 18.5
+            "percent": 15.4
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 12.0
+            "percent": 11.6
           },
           {
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 10.3
+            "percent": 10.6
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 9.2
+            "percent": 9.8
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 20.2
+            "percent": 20.6
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 2.2
+            "percent": 2.1
           },
           {
             "range": "18–24 years",
-            "percent": 4.1
+            "percent": 4.2
           },
           {
             "range": "25–34 years",
-            "percent": 16.0
+            "percent": 16.1
           },
           {
             "range": "35–44 years",
-            "percent": 14.5
+            "percent": 14.9
           },
           {
             "range": "45–54 years",
-            "percent": 13.6
+            "percent": 14.0
           },
           {
             "range": "55–64 years",
@@ -2053,12 +2053,12 @@
           },
           {
             "range": "65+ years",
-            "percent": 30.4
+            "percent": 29.5
           }
         ],
         "gender": {
-          "male": 85.8,
-          "female": 14.2
+          "male": 85.6,
+          "female": 14.4
         },
         "traffic_sources": [
           {
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142925,
+          "views": 142926,
           "likes": 372,
           "comments": 0,
           "is_clean": true,
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28094,
+      "total_views": 28096,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-24T21:20:10.064843+00:00",
+      "latest_run_time": "2026-12-25T02:47:42.166141+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -7512,7 +7512,7 @@
           "title": "He Captured A Famous Landmark With Just Paint #Painting #Artist #Architecture #ArtReels #ViralArt.",
           "uploaded_at": "2026-09-16T14:07:52Z",
           "thumbnail": "https://i.ytimg.com/vi/dIjwAvkghGo/mqdefault.jpg",
-          "views": 146,
+          "views": 147,
           "likes": 3,
           "comments": 0,
           "upload_status": "processed",
@@ -8053,7 +8053,7 @@
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 12.7
+            "percent": 12.8
           },
           {
             "country": "Philippines",
@@ -8071,7 +8071,7 @@
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 14.2
+            "percent": 14.1
           }
         ],
         "age_distribution": [
@@ -8089,7 +8089,7 @@
           },
           {
             "range": "35–44 years",
-            "percent": 26.9
+            "percent": 27.0
           },
           {
             "range": "45–54 years",
@@ -8097,16 +8097,16 @@
           },
           {
             "range": "55–64 years",
-            "percent": 5.2
+            "percent": 5.1
           },
           {
             "range": "65+ years",
-            "percent": 3.9
+            "percent": 3.8
           }
         ],
         "gender": {
-          "male": 45.3,
-          "female": 54.7
+          "male": 45.1,
+          "female": 54.9
         },
         "watch_time_hours": 103.4
       },
@@ -9142,7 +9142,7 @@
           "studio_url": "https://studio.youtube.com/video/dIjwAvkghGo/edit",
           "uploaded_at": "2026-09-16T14:07:32.568030+00:00",
           "thumbnail": "https://i.ytimg.com/vi/dIjwAvkghGo/mqdefault.jpg",
-          "views": 146,
+          "views": 147,
           "likes": 3,
           "comments": 0,
           "is_clean": true,
@@ -12334,7 +12334,7 @@
           "studio_url": "https://studio.youtube.com/video/LcsUVOY7txg/edit",
           "uploaded_at": "2026-11-08T22:19:21Z",
           "thumbnail": "https://i.ytimg.com/vi/LcsUVOY7txg/mqdefault.jpg",
-          "views": 4399,
+          "views": 4400,
           "likes": 122,
           "comments": 0,
           "is_clean": true,
@@ -12382,7 +12382,7 @@
           "studio_url": "https://studio.youtube.com/video/Nugc375oKqE/edit",
           "uploaded_at": "2026-11-07T06:41:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nugc375oKqE/mqdefault.jpg",
-          "views": 2487,
+          "views": 2488,
           "likes": 81,
           "comments": 2,
           "is_clean": true,
