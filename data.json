@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-25T22:05:57.093275+00:00",
+  "timestamp": "2026-12-26T02:32:41.572666+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-26T08:00:00+00:00",
-    "seconds_remaining": 35642,
-    "formatted_countdown": "09h 54m 02s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "26 Dec, 03:35 AM IST"
+    "seconds_remaining": 19638,
+    "formatted_countdown": "05h 27m 18s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "26 Dec, 08:02 AM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359861,
+    "total_views": 2359867,
     "total_likes": 20266,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -1993,72 +1993,72 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 32.0
+            "percent": 32.7
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 15.4
+            "percent": 14.1
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 11.6
+            "percent": 11.4
           },
           {
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 10.6
+            "percent": 10.7
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 9.8
+            "percent": 10.1
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 20.6
+            "percent": 21.0
           }
         ],
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 2.1
+            "percent": 2.0
           },
           {
             "range": "18–24 years",
-            "percent": 4.2
+            "percent": 4.3
           },
           {
             "range": "25–34 years",
-            "percent": 16.1
+            "percent": 16.4
           },
           {
             "range": "35–44 years",
-            "percent": 14.9
+            "percent": 15.3
           },
           {
             "range": "45–54 years",
-            "percent": 14.0
+            "percent": 14.1
           },
           {
             "range": "55–64 years",
-            "percent": 19.1
+            "percent": 18.9
           },
           {
             "range": "65+ years",
-            "percent": 29.5
+            "percent": 29.0
           }
         ],
         "gender": {
-          "male": 85.6,
-          "female": 14.4
+          "male": 85.2,
+          "female": 14.8
         },
         "traffic_sources": [
           {
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142931,
+          "views": 142933,
           "likes": 372,
           "comments": 0,
           "is_clean": true,
@@ -3956,7 +3956,7 @@
           "studio_url": "https://studio.youtube.com/video/IPuYo-fgZkY/edit",
           "uploaded_at": "2026-11-17T00:17:43.046380+00:00",
           "thumbnail": "https://i.ytimg.com/vi/IPuYo-fgZkY/mqdefault.jpg",
-          "views": 260,
+          "views": 261,
           "likes": 1,
           "comments": 0,
           "is_clean": true,
@@ -4324,7 +4324,7 @@
           "studio_url": "https://studio.youtube.com/video/9gHZdaW9Gqo/edit",
           "uploaded_at": "2026-11-04T02:46:09.259005+00:00",
           "thumbnail": "https://i.ytimg.com/vi/9gHZdaW9Gqo/mqdefault.jpg",
-          "views": 773,
+          "views": 774,
           "likes": 4,
           "comments": 0,
           "is_clean": true,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 666,
+          "views": 667,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5724,7 +5724,7 @@
           "studio_url": "https://studio.youtube.com/video/j-7ap6BBpbI/edit",
           "uploaded_at": "2026-11-09T02:40:13Z",
           "thumbnail": "https://i.ytimg.com/vi/j-7ap6BBpbI/mqdefault.jpg",
-          "views": 1490,
+          "views": 1492,
           "likes": 18,
           "comments": 0,
           "is_clean": true,
@@ -8041,13 +8041,13 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 30.4
+            "percent": 30.5
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 25.4
+            "percent": 25.3
           },
           {
             "country": "India",
@@ -8077,7 +8077,7 @@
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 6.2
+            "percent": 6.4
           },
           {
             "range": "18–24 years",
@@ -8101,12 +8101,12 @@
           },
           {
             "range": "65+ years",
-            "percent": 3.8
+            "percent": 3.7
           }
         ],
         "gender": {
-          "male": 45.1,
-          "female": 54.9
+          "male": 45.2,
+          "female": 54.8
         },
         "watch_time_hours": 103.4
       },
@@ -11555,7 +11555,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 602,
-      "total_views": 257362,
+      "total_views": 257368,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
