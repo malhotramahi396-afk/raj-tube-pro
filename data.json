@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-26T02:32:41.572666+00:00",
+  "timestamp": "2026-12-26T09:36:41.608627+00:00",
   "schedule": {
-    "next_slot_iso": "2026-12-26T08:00:00+00:00",
-    "seconds_remaining": 19638,
-    "formatted_countdown": "05h 27m 18s",
-    "slot_label": "01:30 PM IST (Lunch Break Window)",
-    "now_ist": "26 Dec, 08:02 AM IST"
+    "next_slot_iso": "2026-12-26T14:00:00+00:00",
+    "seconds_remaining": 15798,
+    "formatted_countdown": "04h 23m 18s",
+    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
+    "now_ist": "26 Dec, 03:06 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359867,
+    "total_views": 2359880,
     "total_likes": 20266,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12585.9,
+      "watch_time_hours": 12586.1,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214533
+    "avg_views_per_channel": 214535
   },
   "issues": [],
   "channels": [
@@ -1980,13 +1980,13 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636639,
+      "total_views": 1636644,
       "channel_total_videos": 85,
       "avg_views_per_video": 19255,
       "engagement_rate": 0.8,
       "total_likes": 8874,
       "analytics": {
-        "watch_time_hours": 8728.7,
+        "watch_time_hours": 8728.8,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -3120,7 +3120,7 @@
           "studio_url": "https://studio.youtube.com/video/388dcifu_As/edit",
           "uploaded_at": "2026-09-20T14:08:56.033964+00:00",
           "thumbnail": "https://i.ytimg.com/vi/388dcifu_As/mqdefault.jpg",
-          "views": 35223,
+          "views": 35224,
           "likes": 226,
           "comments": 5,
           "is_clean": true,
@@ -3152,7 +3152,7 @@
           "studio_url": "https://studio.youtube.com/video/57rwnWsFfMw/edit",
           "uploaded_at": "2026-09-18T14:09:16.211199+00:00",
           "thumbnail": "https://i.ytimg.com/vi/57rwnWsFfMw/mqdefault.jpg",
-          "views": 41728,
+          "views": 41729,
           "likes": 206,
           "comments": 1,
           "is_clean": true,
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28098,
+      "total_views": 28102,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-25T21:21:12.423985+00:00",
+      "latest_run_time": "2026-12-26T02:40:18.662038+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -4788,7 +4788,7 @@
           "studio_url": "https://studio.youtube.com/video/ifcUhMUTUMM/edit",
           "uploaded_at": "2026-10-20T20:02:28.312415+00:00",
           "thumbnail": "https://i.ytimg.com/vi/ifcUhMUTUMM/mqdefault.jpg",
-          "views": 1095,
+          "views": 1097,
           "likes": 34,
           "comments": 0,
           "is_clean": true,
@@ -5212,13 +5212,13 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286734,
+      "total_views": 286738,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
       "total_likes": 2192,
       "analytics": {
-        "watch_time_hours": 1529.2,
+        "watch_time_hours": 1529.3,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
