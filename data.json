@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-26T23:55:13.924465+00:00",
+  "timestamp": "2026-12-27T05:06:21.407069+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-27T08:00:00+00:00",
-    "seconds_remaining": 29086,
-    "formatted_countdown": "08h 04m 46s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "27 Dec, 05:25 AM IST"
+    "seconds_remaining": 10418,
+    "formatted_countdown": "02h 53m 38s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "27 Dec, 10:36 AM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2005,
-    "total_views": 2359892,
+    "total_views": 2359925,
     "total_likes": 20268,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12586.1,
+      "watch_time_hours": 12586.2,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214536
+    "avg_views_per_channel": 214539
   },
   "issues": [],
   "channels": [
@@ -1980,7 +1980,7 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636649,
+      "total_views": 1636655,
       "channel_total_videos": 85,
       "avg_views_per_video": 19255,
       "engagement_rate": 0.8,
@@ -1993,13 +1993,13 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 32.7
+            "percent": 33.6
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 14.1
+            "percent": 13.5
           },
           {
             "country": "Indonesia",
@@ -2011,13 +2011,13 @@
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 10.7
+            "percent": 10.6
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 10.1
+            "percent": 9.9
           },
           {
             "country": "Other countries",
@@ -2029,19 +2029,19 @@
         "age_distribution": [
           {
             "range": "13–17 years",
-            "percent": 2.0
+            "percent": 1.9
           },
           {
             "range": "18–24 years",
-            "percent": 4.3
+            "percent": 4.4
           },
           {
             "range": "25–34 years",
-            "percent": 16.4
+            "percent": 16.7
           },
           {
             "range": "35–44 years",
-            "percent": 15.3
+            "percent": 15.5
           },
           {
             "range": "45–54 years",
@@ -2049,16 +2049,16 @@
           },
           {
             "range": "55–64 years",
-            "percent": 18.9
+            "percent": 18.8
           },
           {
             "range": "65+ years",
-            "percent": 29.0
+            "percent": 28.6
           }
         ],
         "gender": {
-          "male": 85.2,
-          "female": 14.8
+          "male": 85.1,
+          "female": 14.9
         },
         "traffic_sources": [
           {
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28106,
+      "total_views": 28113,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-26T20:10:40.920962+00:00",
+      "latest_run_time": "2026-12-27T01:57:56.387647+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286738,
+      "total_views": 286739,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -7983,7 +7983,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 27,
-      "total_views": 19388,
+      "total_views": 19389,
       "channel_total_videos": 74,
       "uploaded_count": 73,
       "drive_queue_count": 0,
@@ -8041,13 +8041,13 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 30.5
+            "percent": 30.6
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 25.3
+            "percent": 25.1
           },
           {
             "country": "India",
@@ -8065,7 +8065,7 @@
             "country": "Uzbekistan",
             "code": "UZ",
             "flag": "🇺🇿",
-            "percent": 6.7
+            "percent": 6.8
           },
           {
             "country": "Other countries",
@@ -11555,7 +11555,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 602,
-      "total_views": 257370,
+      "total_views": 257387,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -11636,7 +11636,7 @@
           "male": 70.0,
           "female": 30.0
         },
-        "watch_time_hours": 1372.6
+        "watch_time_hours": 1372.7
       },
       "uploaded_videos": [
         {
@@ -11966,7 +11966,7 @@
           "studio_url": "https://studio.youtube.com/video/6X2_hU6z4PY/edit",
           "uploaded_at": "2026-11-21T07:47:00Z",
           "thumbnail": "https://i.ytimg.com/vi/6X2_hU6z4PY/mqdefault.jpg",
-          "views": 1174,
+          "views": 1176,
           "likes": 44,
           "comments": 0,
           "is_clean": true,
@@ -14439,7 +14439,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 30,
-      "total_views": 6420,
+      "total_views": 6421,
       "channel_total_videos": 80,
       "uploaded_count": 70,
       "drive_queue_count": 0,
