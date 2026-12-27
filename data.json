@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-27T17:58:20.792910+00:00",
+  "timestamp": "2026-12-27T22:04:56.756658+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-28T08:00:00+00:00",
-    "seconds_remaining": 50499,
-    "formatted_countdown": "14h 01m 39s",
+    "seconds_remaining": 35703,
+    "formatted_countdown": "09h 55m 03s",
     "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "27 Dec, 11:28 PM IST"
+    "now_ist": "28 Dec, 03:34 AM IST"
   },
   "summary": {
     "total_channels": 11,
@@ -2320,7 +2320,7 @@
           "studio_url": "https://studio.youtube.com/video/UOEcIAskKbI/edit",
           "uploaded_at": "2026-10-18T16:14:51Z",
           "thumbnail": "https://i.ytimg.com/vi/UOEcIAskKbI/mqdefault.jpg",
-          "views": 36678,
+          "views": 36680,
           "likes": 99,
           "comments": 3,
           "is_clean": true,
@@ -3184,7 +3184,7 @@
           "title": "That Championship Belt Changed The Whole Faceoff #PowerSlap #SlapFight #Championship #CombatSports #",
           "uploaded_at": "2026-09-17T14:11:02Z",
           "thumbnail": "https://i.ytimg.com/vi/D8s-tKl9wSg/mqdefault.jpg",
-          "views": 13206,
+          "views": 13207,
           "likes": 175,
           "comments": 5,
           "upload_status": "processed",
@@ -3771,7 +3771,7 @@
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-27T01:57:56.387647+00:00",
+      "latest_run_time": "2026-12-27T20:43:12.879717+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -4340,7 +4340,7 @@
           "studio_url": "https://studio.youtube.com/video/vPE3GnQxYxY/edit",
           "uploaded_at": "2026-11-03T21:49:46.742506+00:00",
           "thumbnail": "https://i.ytimg.com/vi/vPE3GnQxYxY/mqdefault.jpg",
-          "views": 962,
+          "views": 963,
           "likes": 17,
           "comments": 0,
           "is_clean": true,
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 668,
+          "views": 669,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5184,7 +5184,7 @@
         "is_blocked": false
       },
       "total_likes": 527,
-      "avg_views_per_video": 351,
+      "avg_views_per_video": 352,
       "slots": [
         {
           "time_ist": "21:50 IST",
@@ -6684,7 +6684,7 @@
           "studio_url": "https://studio.youtube.com/video/dbrJ3XVIq_4/edit",
           "uploaded_at": "2026-10-14T23:29:00Z",
           "thumbnail": "https://i.ytimg.com/vi/dbrJ3XVIq_4/mqdefault.jpg",
-          "views": 1750,
+          "views": 1751,
           "likes": 9,
           "comments": 0,
           "is_clean": true,
@@ -12142,7 +12142,7 @@
           "studio_url": "https://studio.youtube.com/video/d9wtUtoEwEo/edit",
           "uploaded_at": "2026-11-15T23:02:36Z",
           "thumbnail": "https://i.ytimg.com/vi/d9wtUtoEwEo/mqdefault.jpg",
-          "views": 1323,
+          "views": 1324,
           "likes": 20,
           "comments": 0,
           "is_clean": true,
