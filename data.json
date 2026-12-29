@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-28T21:01:20.822535+00:00",
+  "timestamp": "2026-12-29T03:55:41.907144+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-29T08:00:00+00:00",
-    "seconds_remaining": 39519,
-    "formatted_countdown": "10h 58m 39s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "29 Dec, 02:31 AM IST"
+    "seconds_remaining": 14658,
+    "formatted_countdown": "04h 04m 18s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "29 Dec, 09:25 AM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2004,
-    "total_views": 2359968,
+    "total_views": 2359978,
     "total_likes": 20268,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -1993,25 +1993,25 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 34.3
+            "percent": 35.3
           },
           {
             "country": "India",
             "code": "IN",
             "flag": "🇮🇳",
-            "percent": 13.0
+            "percent": 12.4
           },
           {
             "country": "Indonesia",
             "code": "ID",
             "flag": "🇮🇩",
-            "percent": 11.4
+            "percent": 11.2
           },
           {
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 10.7
+            "percent": 10.5
           },
           {
             "country": "Philippines",
@@ -2033,32 +2033,32 @@
           },
           {
             "range": "18–24 years",
-            "percent": 4.4
+            "percent": 4.5
           },
           {
             "range": "25–34 years",
-            "percent": 16.7
+            "percent": 17.0
           },
           {
             "range": "35–44 years",
-            "percent": 15.7
+            "percent": 16.1
           },
           {
             "range": "45–54 years",
-            "percent": 14.1
+            "percent": 14.4
           },
           {
             "range": "55–64 years",
-            "percent": 18.7
+            "percent": 18.5
           },
           {
             "range": "65+ years",
-            "percent": 28.5
+            "percent": 27.6
           }
         ],
         "gender": {
-          "male": 84.9,
-          "female": 15.1
+          "male": 84.7,
+          "female": 15.3
         },
         "traffic_sources": [
           {
@@ -2928,7 +2928,7 @@
           "studio_url": "https://studio.youtube.com/video/r_RTNW2Moio/edit",
           "uploaded_at": "2026-09-26T13:03:56Z",
           "thumbnail": "https://i.ytimg.com/vi/r_RTNW2Moio/mqdefault.jpg",
-          "views": 25523,
+          "views": 25525,
           "likes": 203,
           "comments": 0,
           "is_clean": true,
@@ -3008,7 +3008,7 @@
           "studio_url": "https://studio.youtube.com/video/DQyu5bBX5nY/edit",
           "uploaded_at": "2026-09-24T08:04:18Z",
           "thumbnail": "https://i.ytimg.com/vi/DQyu5bBX5nY/mqdefault.jpg",
-          "views": 142939,
+          "views": 142940,
           "likes": 372,
           "comments": 0,
           "is_clean": true,
@@ -3152,7 +3152,7 @@
           "studio_url": "https://studio.youtube.com/video/57rwnWsFfMw/edit",
           "uploaded_at": "2026-09-18T14:09:16.211199+00:00",
           "thumbnail": "https://i.ytimg.com/vi/57rwnWsFfMw/mqdefault.jpg",
-          "views": 41731,
+          "views": 41733,
           "likes": 206,
           "comments": 1,
           "is_clean": true,
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563781,
+          "views": 563788,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -3771,7 +3771,7 @@
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2026-12-28T02:25:52.056697+00:00",
+      "latest_run_time": "2026-12-29T00:38:41.188437+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -4340,7 +4340,7 @@
           "studio_url": "https://studio.youtube.com/video/vPE3GnQxYxY/edit",
           "uploaded_at": "2026-11-03T21:49:46.742506+00:00",
           "thumbnail": "https://i.ytimg.com/vi/vPE3GnQxYxY/mqdefault.jpg",
-          "views": 965,
+          "views": 966,
           "likes": 17,
           "comments": 0,
           "is_clean": true,
@@ -4788,7 +4788,7 @@
           "studio_url": "https://studio.youtube.com/video/ifcUhMUTUMM/edit",
           "uploaded_at": "2026-10-20T20:02:28.312415+00:00",
           "thumbnail": "https://i.ytimg.com/vi/ifcUhMUTUMM/mqdefault.jpg",
-          "views": 1099,
+          "views": 1100,
           "likes": 34,
           "comments": 0,
           "is_clean": true,
@@ -5012,7 +5012,7 @@
           "studio_url": "https://studio.youtube.com/video/GsgONDii1K8/edit",
           "uploaded_at": "2026-10-10T17:40:46Z",
           "thumbnail": "https://i.ytimg.com/vi/GsgONDii1K8/mqdefault.jpg",
-          "views": 80,
+          "views": 81,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -5212,7 +5212,7 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286742,
+      "total_views": 286745,
       "channel_total_videos": 149,
       "avg_views_per_video": 1924,
       "engagement_rate": 1.0,
@@ -8598,7 +8598,7 @@
           "studio_url": "https://studio.youtube.com/video/Kj7NkFiTGts/edit",
           "uploaded_at": "2026-10-30T02:57:34Z",
           "thumbnail": "https://i.ytimg.com/vi/Kj7NkFiTGts/mqdefault.jpg",
-          "views": 7,
+          "views": 10,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -8614,7 +8614,7 @@
           "studio_url": "https://studio.youtube.com/video/LPcmcX-dETg/edit",
           "uploaded_at": "2026-10-28T02:36:20Z",
           "thumbnail": "https://i.ytimg.com/vi/LPcmcX-dETg/mqdefault.jpg",
-          "views": 17,
+          "views": 18,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -11555,7 +11555,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 601,
-      "total_views": 257393,
+      "total_views": 257400,
       "channel_total_videos": 96,
       "uploaded_count": 96,
       "drive_queue_count": 0,
@@ -11646,7 +11646,7 @@
           "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
           "uploaded_at": "2026-12-03T19:47:53Z",
           "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-          "views": 33501,
+          "views": 33502,
           "likes": 774,
           "comments": 3,
           "is_clean": true,
@@ -13197,7 +13197,7 @@
         "studio_url": "https://studio.youtube.com/video/OvOz9Tq3WeA/edit",
         "uploaded_at": "2026-12-03T19:47:53Z",
         "thumbnail": "https://i.ytimg.com/vi/OvOz9Tq3WeA/mqdefault.jpg",
-        "views": 33501,
+        "views": 33502,
         "likes": 774,
         "comments": 3,
         "is_clean": true,
