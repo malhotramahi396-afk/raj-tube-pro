@@ -1,13 +1,13 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2026-12-30T22:24:09.492049+00:00",
+  "timestamp": "2026-12-31T02:57:51.299771+00:00",
   "schedule": {
     "next_slot_iso": "2026-12-31T08:00:00+00:00",
-    "seconds_remaining": 34550,
-    "formatted_countdown": "09h 35m 50s",
-    "slot_label": "01:30 PM IST Tomorrow (Lunch Break)",
-    "now_ist": "31 Dec, 03:54 AM IST"
+    "seconds_remaining": 18128,
+    "formatted_countdown": "05h 02m 08s",
+    "slot_label": "01:30 PM IST (Lunch Break Window)",
+    "now_ist": "31 Dec, 08:27 AM IST"
   },
   "summary": {
     "total_channels": 11,
@@ -1993,13 +1993,7 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 36.4
-          },
-          {
-            "country": "India",
-            "code": "IN",
-            "flag": "🇮🇳",
-            "percent": 10.9
+            "percent": 36.9
           },
           {
             "country": "Indonesia",
@@ -2011,19 +2005,25 @@
             "country": "Germany",
             "code": "DE",
             "flag": "🇩🇪",
-            "percent": 10.6
+            "percent": 10.4
+          },
+          {
+            "country": "India",
+            "code": "IN",
+            "flag": "🇮🇳",
+            "percent": 10.4
           },
           {
             "country": "Philippines",
             "code": "PH",
             "flag": "🇵🇭",
-            "percent": 9.8
+            "percent": 9.7
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 21.4
+            "percent": 21.7
           }
         ],
         "age_distribution": [
@@ -2037,23 +2037,23 @@
           },
           {
             "range": "25–34 years",
-            "percent": 16.9
+            "percent": 17.0
           },
           {
             "range": "35–44 years",
-            "percent": 16.3
+            "percent": 16.4
           },
           {
             "range": "45–54 years",
-            "percent": 14.6
+            "percent": 14.7
           },
           {
             "range": "55–64 years",
-            "percent": 18.6
+            "percent": 18.7
           },
           {
             "range": "65+ years",
-            "percent": 27.5
+            "percent": 27.3
           }
         ],
         "gender": {
@@ -3250,7 +3250,7 @@
           "title": "One Table One Belt And Huge Pressure #SlapFight #PowerSlap #Championship #CombatSports #FYP.",
           "uploaded_at": "2026-09-15T21:09:27Z",
           "thumbnail": "https://i.ytimg.com/vi/74d1M_ceEM0/mqdefault.jpg",
-          "views": 563796,
+          "views": 563797,
           "likes": 1991,
           "comments": 20,
           "upload_status": "processed",
@@ -3492,7 +3492,7 @@
           "title": "He Was Not Backing Down From Anyone #SlapFight #PowerSlap #SlapFighting #Viral #Sports.",
           "uploaded_at": "2026-09-11T16:04:35Z",
           "thumbnail": "https://i.ytimg.com/vi/t5oF0IsXkN0/mqdefault.jpg",
-          "views": 46450,
+          "views": 46453,
           "likes": 383,
           "comments": 1,
           "upload_status": "processed",
@@ -4916,7 +4916,7 @@
           "studio_url": "https://studio.youtube.com/video/Nz8kSIfr4qg/edit",
           "uploaded_at": "2026-10-13T22:59:07Z",
           "thumbnail": "https://i.ytimg.com/vi/Nz8kSIfr4qg/mqdefault.jpg",
-          "views": 676,
+          "views": 677,
           "likes": 0,
           "comments": 0,
           "is_clean": true,
@@ -8041,7 +8041,7 @@
             "country": "United States",
             "code": "US",
             "flag": "🇺🇸",
-            "percent": 29.8
+            "percent": 29.6
           },
           {
             "country": "Indonesia",
@@ -8065,13 +8065,13 @@
             "country": "Uzbekistan",
             "code": "UZ",
             "flag": "🇺🇿",
-            "percent": 6.8
+            "percent": 6.9
           },
           {
             "country": "Other countries",
             "code": "OTHER",
             "flag": "🌐",
-            "percent": 14.2
+            "percent": 14.3
           }
         ],
         "age_distribution": [
@@ -8262,7 +8262,7 @@
           "studio_url": "https://studio.youtube.com/video/BEkQuMPdy0E/edit",
           "uploaded_at": "2026-11-14T03:33:04Z",
           "thumbnail": "https://i.ytimg.com/vi/BEkQuMPdy0E/mqdefault.jpg",
-          "views": 1379,
+          "views": 1380,
           "likes": 20,
           "comments": 0,
           "is_clean": true,
@@ -12254,7 +12254,7 @@
           "studio_url": "https://studio.youtube.com/video/hS2HHHFeWEM/edit",
           "uploaded_at": "2026-11-12T00:54:33Z",
           "thumbnail": "https://i.ytimg.com/vi/hS2HHHFeWEM/mqdefault.jpg",
-          "views": 26549,
+          "views": 26550,
           "likes": 663,
           "comments": 1,
           "is_clean": true,
@@ -12766,7 +12766,7 @@
           "studio_url": "https://studio.youtube.com/video/Ul0zJ5Dz-0Q/edit",
           "uploaded_at": "2026-10-22T21:48:19Z",
           "thumbnail": "https://i.ytimg.com/vi/Ul0zJ5Dz-0Q/mqdefault.jpg",
-          "views": 462,
+          "views": 463,
           "likes": 17,
           "comments": 0,
           "is_clean": true,
