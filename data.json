@@ -1,20 +1,20 @@
 {
   "app_name": "Raj Tube Pro",
   "version": "6.1.0",
-  "timestamp": "2027-01-02T02:51:23.700258+00:00",
+  "timestamp": "2027-01-02T10:03:35.380536+00:00",
   "schedule": {
-    "next_slot_iso": "2027-01-02T08:00:00+00:00",
-    "seconds_remaining": 18516,
-    "formatted_countdown": "05h 08m 36s",
-    "slot_label": "01:30 PM IST (Lunch Break Window)",
-    "now_ist": "02 Jan, 08:21 AM IST"
+    "next_slot_iso": "2027-01-02T14:00:00+00:00",
+    "seconds_remaining": 14184,
+    "formatted_countdown": "03h 56m 24s",
+    "slot_label": "07:30 PM IST (Prime Wildlife Viral Peak)",
+    "now_ist": "02 Jan, 03:33 PM IST"
   },
   "summary": {
     "total_channels": 11,
     "total_uploaded": 908,
     "total_in_queue": 36,
     "total_subscribers": 2004,
-    "total_views": 2360178,
+    "total_views": 2360193,
     "total_likes": 20268,
     "network_engagement": 0.8,
     "total_runway_days": 17.8,
@@ -31,7 +31,7 @@
       "uploaded_at": "2026-09-15T21:09:27Z"
     },
     "analytics": {
-      "watch_time_hours": 12587.6,
+      "watch_time_hours": 12587.8,
       "avg_view_duration": "0:24",
       "top_countries": [
         {
@@ -155,7 +155,7 @@
       ],
       "peak_hours": "6:00 PM – 10:30 PM IST (Peak Global Viewing Window)"
     },
-    "avg_views_per_channel": 214562
+    "avg_views_per_channel": 214563
   },
   "issues": [],
   "channels": [
@@ -1980,13 +1980,13 @@
       "color": "#F59E0B",
       "avatar_url": "https://yt3.ggpht.com/TTLhq8ijvpChRrWaVb1i96FzeFG02Gd31oOfWo4EdOtBtfqTD6h0TrRmEOTd2fE8V0kPexV6EA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 993,
-      "total_views": 1636733,
+      "total_views": 1636739,
       "channel_total_videos": 85,
       "avg_views_per_video": 19256,
       "engagement_rate": 0.8,
       "total_likes": 8873,
       "analytics": {
-        "watch_time_hours": 8729.2,
+        "watch_time_hours": 8729.3,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -3152,7 +3152,7 @@
           "studio_url": "https://studio.youtube.com/video/57rwnWsFfMw/edit",
           "uploaded_at": "2026-09-18T14:09:16.211199+00:00",
           "thumbnail": "https://i.ytimg.com/vi/57rwnWsFfMw/mqdefault.jpg",
-          "views": 41738,
+          "views": 41740,
           "likes": 206,
           "comments": 1,
           "is_clean": true,
@@ -3765,13 +3765,13 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 68,
-      "total_views": 28214,
+      "total_views": 28218,
       "channel_total_videos": 80,
       "uploaded_count": 80,
       "drive_queue_count": 0,
       "drive_videos_count": 0,
       "runway_days": 0.0,
-      "latest_run_time": "2027-01-01T22:18:17.486603+00:00",
+      "latest_run_time": "2027-01-02T02:57:05.254592+00:00",
       "latest_run_status": "success",
       "schedule": {
         "videos_per_day": 2,
@@ -3956,7 +3956,7 @@
           "studio_url": "https://studio.youtube.com/video/IPuYo-fgZkY/edit",
           "uploaded_at": "2026-11-17T00:17:43.046380+00:00",
           "thumbnail": "https://i.ytimg.com/vi/IPuYo-fgZkY/mqdefault.jpg",
-          "views": 266,
+          "views": 267,
           "likes": 1,
           "comments": 0,
           "is_clean": true,
@@ -4772,7 +4772,7 @@
           "studio_url": "https://studio.youtube.com/video/nfJjGzA-TeY/edit",
           "uploaded_at": "2026-10-21T01:02:42.741056+00:00",
           "thumbnail": "https://i.ytimg.com/vi/nfJjGzA-TeY/mqdefault.jpg",
-          "views": 1252,
+          "views": 1253,
           "likes": 23,
           "comments": 1,
           "is_clean": true,
@@ -4964,7 +4964,7 @@
           "studio_url": "https://studio.youtube.com/video/LWj7Ti5NJ3M/edit",
           "uploaded_at": "2026-10-11T23:09:30Z",
           "thumbnail": "https://i.ytimg.com/vi/LWj7Ti5NJ3M/mqdefault.jpg",
-          "views": 1596,
+          "views": 1597,
           "likes": 55,
           "comments": 0,
           "is_clean": true,
@@ -5212,13 +5212,13 @@
       "color": "#EC4899",
       "avatar_url": "https://yt3.ggpht.com/pqIrk9GBtAR6cdyBH5C_kHNWA1jlu4VT9ZLKxdYTFW6IvVQLWbtFO3OUxrSV1Jm1SR0JAyTrAA=s240-c-k-c0x00ffffff-no-rj",
       "subscribers": 133,
-      "total_views": 286752,
+      "total_views": 286756,
       "channel_total_videos": 149,
       "avg_views_per_video": 1925,
       "engagement_rate": 1.0,
       "total_likes": 2192,
       "analytics": {
-        "watch_time_hours": 1529.3,
+        "watch_time_hours": 1529.4,
         "avg_view_duration": "0:24",
         "top_countries": [
           {
@@ -11806,7 +11806,7 @@
           "studio_url": "https://studio.youtube.com/video/VctrFvIN40s/edit",
           "uploaded_at": "2026-11-27T09:10:50Z",
           "thumbnail": "https://i.ytimg.com/vi/VctrFvIN40s/mqdefault.jpg",
-          "views": 46182,
+          "views": 46183,
           "likes": 1195,
           "comments": 9,
           "is_clean": true,
@@ -11966,7 +11966,7 @@
           "studio_url": "https://studio.youtube.com/video/6X2_hU6z4PY/edit",
           "uploaded_at": "2026-11-21T07:47:00Z",
           "thumbnail": "https://i.ytimg.com/vi/6X2_hU6z4PY/mqdefault.jpg",
-          "views": 1177,
+          "views": 1180,
           "likes": 44,
           "comments": 0,
           "is_clean": true,
@@ -13229,7 +13229,7 @@
       "status_label": "24/7 Autopilot • Scheduled",
       "status_color": "#10B981",
       "subscribers": 23,
-      "total_views": 4588,
+      "total_views": 4589,
       "channel_total_videos": 57,
       "uploaded_count": 65,
       "drive_queue_count": 0,
